@@ -1,0 +1,501 @@
+City,State,Severity,Accident_Time,Weather_Condition,Road_Condition,Contributing_Factor,Vehicle_Type
+Dallas,Texas,2,2017-04-23 22:49:52,Clear,Dry,Pedestrian Crossing,Van
+San Jose,California,3,2020-03-10 09:43:55,Mostly Cloudy,Dry,General Traffic / Speeding,Bus
+Salem,Virginia,3,2018-10-24 11:17:55,Clear,Dry,General Traffic / Speeding,Passenger Car
+Naples,Florida,2,2018-02-09 14:48:07,Scattered Clouds,Dry,General Traffic / Speeding,Passenger Car
+Chestertown,Maryland,2,2020-12-29 03:54:17,Fair,Dry,General Traffic / Speeding,Motorcycle
+Sewell,New Jersey,2,2021-11-11 18:43:00,Mostly Cloudy,Dry,General Traffic / Speeding,Truck
+Los Angeles,California,2,2022-08-11 07:27:00,Fair,Dry,General Traffic / Speeding,Van
+Murrieta,California,2,2022-04-21 07:12:30.000000000,Fair,Dry,General Traffic / Speeding,Truck
+Columbia,South Carolina,2,2022-08-26 16:24:00,Fair,Dry,Pedestrian Crossing,Passenger Car
+Snowville,Utah,2,2022-12-10 05:13:00.000000000,Fair,Icy,General Traffic / Speeding,Van
+Hancock,Maryland,2,2019-11-12 08:13:03,Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Sarasota,Florida,2,2022-06-06 12:56:27,Fair,Dry,General Traffic / Speeding,Passenger Car
+Lafayette,California,2,2022-09-06 00:22:12,Fair,Dry,General Traffic / Speeding,Van
+Phoenix,Arizona,3,2021-10-26 15:11:40,Fair,Dry,General Traffic / Speeding,Van
+American Fork,Utah,2,2021-03-18 14:15:35,Mostly Cloudy,Dry,General Traffic / Speeding,Motorcycle
+Huntingdon Valley,Pennsylvania,2,2021-08-10 15:36:30,Mostly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Jetersville,Virginia,4,2021-01-26 11:50:30,Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Chicago,Illinois,3,2020-11-19 22:53:01,Partly Cloudy / Windy,Dry,General Traffic / Speeding,Bus
+Atlanta,Georgia,2,2018-08-02 15:18:57,Light Rain,Wet,Pedestrian Crossing,Passenger Car
+Council Bluffs,Iowa,3,2019-10-12 10:40:53,Fair,Dry,General Traffic / Speeding,Passenger Car
+Seattle,Washington,3,2019-01-06 23:01:49,Overcast,Dry,General Traffic / Speeding,Passenger Car
+Charlotte,North Carolina,2,2021-11-09 13:10:00,Fair,Dry,General Traffic / Speeding,Truck
+Falls Church,Virginia,2,2023-01-30 13:17:30,Partly Cloudy,Dry,Junction / Intersection,Motorcycle
+Hazelwood,Missouri,3,2021-04-28 16:11:44,Cloudy,Dry,General Traffic / Speeding,Motorcycle
+Rialto,California,2,2021-09-26 08:46:10,Haze,Dry,General Traffic / Speeding,Van
+Manassas,Virginia,3,2019-07-01 18:40:13,Fair,Dry,General Traffic / Speeding,Passenger Car
+Omaha,Nebraska,2,2017-05-01 12:47:33,Overcast,Dry,General Traffic / Speeding,Passenger Car
+Marion,North Carolina,2,2022-03-03 08:59:00,Fair,Dry,General Traffic / Speeding,Truck
+Simpsonville,South Carolina,3,2019-08-23 17:42:36,Partly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Charlottesville,Virginia,2,2021-06-18 20:15:30.000000,Fair,Dry,General Traffic / Speeding,Passenger Car
+Vienna,Virginia,2,2019-09-20 06:49:11,Fair,Dry,Pedestrian Crossing,Passenger Car
+Greenville,South Carolina,2,2021-01-05 16:49:07,Partly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Nashville,Tennessee,2,2019-09-09 08:46:38,Mostly Cloudy,Dry,General Traffic / Speeding,Truck
+Overland Park,Kansas,2,2017-01-06 17:43:03,Clear,Icy,General Traffic / Speeding,Van
+Orlando,Florida,2,2021-11-20 17:55:30,Fair,Dry,General Traffic / Speeding,Passenger Car
+Orlando,Florida,2,2022-08-30 17:47:08,Thunder,Dry,General Traffic / Speeding,Truck
+Coleville,California,2,2020-03-01 07:44:22,Light Snow,Icy,General Traffic / Speeding,Motorcycle
+Laurel,Maryland,2,2021-03-22 08:59:35,Fair,Dry,General Traffic / Speeding,Van
+El Paso,Texas,2,2020-03-24 17:22:03,Partly Cloudy,Dry,General Traffic / Speeding,Motorcycle
+Westlake Village,California,2,2022-10-06 15:26:27.000000000,Haze,Dry,General Traffic / Speeding,Passenger Car
+Mesa,Arizona,2,2022-07-25 21:49:00,Mostly Cloudy,Dry,General Traffic / Speeding,Motorcycle
+Binghamton,New York,2,2020-02-12 16:01:56,Fair,Dry,General Traffic / Speeding,Passenger Car
+Sterling,Virginia,2,2018-06-18 08:53:37,Scattered Clouds,Dry,Pedestrian Crossing,Passenger Car
+Raleigh,North Carolina,2,2022-06-16 20:36:14,Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Sandy,Utah,2,2019-06-26 18:28:00,Partly Cloudy,Dry,General Traffic / Speeding,Truck
+New Castle,Delaware,2,2020-11-12 01:26:00,Rain,Wet,Junction / Intersection,Passenger Car
+Anaheim,California,2,2021-10-23 18:40:30,Partly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Saint Pauls,North Carolina,3,2021-09-23 04:00:53,Cloudy,Dry,General Traffic / Speeding,Motorcycle
+Friant,California,2,2019-10-30 16:50:00,Smoke,Dry,General Traffic / Speeding,Passenger Car
+Morgantown,West Virginia,4,2018-10-24 14:45:05,Overcast,Dry,General Traffic / Speeding,Passenger Car
+Los Angeles,California,3,2017-03-09 14:39:34,Clear,Dry,General Traffic / Speeding,Passenger Car
+Walstonburg,North Carolina,2,2020-08-14 07:53:26,Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Palmetto,Georgia,2,2017-07-19 11:44:10,Scattered Clouds,Dry,Junction / Intersection,Passenger Car
+Eugene,Oregon,2,2022-08-13 20:09:59,Fair,Dry,General Traffic / Speeding,Passenger Car
+Sunol,California,3,2021-11-19 13:47:44,Cloudy,Dry,General Traffic / Speeding,Passenger Car
+San Antonio,Texas,2,2017-07-27 20:32:34,Partly Cloudy,Dry,General Traffic / Speeding,Motorcycle
+Fremont,California,2,2021-12-16 17:24:30,Partly Cloudy,Dry,General Traffic / Speeding,Bus
+Montgomery,Alabama,2,2021-03-12 11:29:59,Partly Cloudy,Dry,Pedestrian Crossing,Truck
+Los Angeles,California,1,2022-06-28 17:59:07,Fair,Dry,General Traffic / Speeding,Van
+San Diego,California,3,2019-11-05 16:27:19,Partly Cloudy,Dry,General Traffic / Speeding,Motorcycle
+Houston,Texas,2,2016-08-19 16:11:55,Clear,Dry,General Traffic / Speeding,Bus
+Columbia,South Carolina,2,2021-06-18 11:27:52,Fair,Dry,General Traffic / Speeding,Van
+Los Angeles,California,3,2016-07-29 12:07:29,Clear,Dry,General Traffic / Speeding,Motorcycle
+Miami,Florida,2,2022-03-02 13:14:09,Mostly Cloudy,Dry,Pedestrian Crossing,Motorcycle
+Austin,Texas,2,2019-09-30 11:11:59,Mostly Cloudy,Dry,General Traffic / Speeding,Motorcycle
+Ringgold,Virginia,2,2019-11-16 19:22:33,Cloudy,Dry,General Traffic / Speeding,Truck
+Raleigh,North Carolina,2,2022-04-19 07:43:55,Fair,Dry,General Traffic / Speeding,Passenger Car
+Skyforest,California,2,2022-12-12 19:05:00,Fair,Dry,General Traffic / Speeding,Passenger Car
+Wellsville,Kansas,2,2022-02-17 10:32:42,Snow / Windy,Icy,General Traffic / Speeding,Truck
+Fayetteville,Arkansas,2,2022-10-13 06:54:53,Partly Cloudy,Dry,General Traffic / Speeding,Truck
+Hawthorne,New York,2,2016-12-16 16:24:35,Clear,Icy,Junction / Intersection,Passenger Car
+Boston,Massachusetts,2,2020-04-17 19:20:09,Cloudy,Dry,Pedestrian Crossing,Truck
+Houston,Texas,2,2016-07-28 18:54:53,Clear,Dry,Failure to Yield,Truck
+Forestville,California,2,2020-11-07 13:31:23,Fair,Dry,General Traffic / Speeding,Motorcycle
+Pompano Beach,Florida,2,2021-12-30 13:46:55,Fair,Dry,General Traffic / Speeding,Passenger Car
+Minneapolis,Minnesota,2,2021-02-21 23:30:35,Fog,Icy,Junction / Intersection,Passenger Car
+Stevinson,California,2,2020-12-31 07:45:00,Fair,Dry,General Traffic / Speeding,Motorcycle
+Sherman Oaks,California,2,2016-08-16 12:58:49,Clear,Dry,Junction / Intersection,Motorcycle
+Riverside,California,2,2021-09-06 14:07:21,Fair,Dry,Junction / Intersection,Bus
+Tolleson,Arizona,3,2018-03-29 16:47:31,Partly Cloudy,Dry,General Traffic / Speeding,Motorcycle
+Saint Cloud,Florida,2,2020-11-05 03:23:00,Fair,Dry,General Traffic / Speeding,Motorcycle
+San Jose,California,1,2020-04-05 23:03:31,Mostly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Calabasas,California,2,2018-07-03 20:50:27,Clear,Dry,General Traffic / Speeding,Passenger Car
+Syosset,New York,2,2023-03-27 08:39:00.000000000,Fair,Dry,Junction / Intersection,Passenger Car
+San Diego,California,2,2021-01-29 23:55:00,Fair,Dry,General Traffic / Speeding,Van
+San Jose,California,2,2022-03-02 02:48:00.000000000,Mostly Cloudy,Dry,Pedestrian Crossing,Bus
+Princeton,New Jersey,2,2021-11-09 06:34:30,Fair,Dry,Junction / Intersection,Passenger Car
+Eugene,Oregon,2,2022-04-16 11:04:20.000000000,Light Rain,Wet,Junction / Intersection,Truck
+Hialeah,Florida,2,2022-04-11 17:16:55,Partly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Mulberry,Arkansas,2,2021-11-09 14:06:01,Fair,Dry,General Traffic / Speeding,Passenger Car
+Nashville,Tennessee,3,2021-07-29 07:20:06,Partly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Tacoma,Washington,2,2022-09-27 08:56:00.000000000,Fog,Dry,General Traffic / Speeding,Passenger Car
+Arlington,Texas,2,2017-04-20 12:50:03,Scattered Clouds,Dry,General Traffic / Speeding,Bus
+Gaffney,South Carolina,3,2019-02-12 07:40:32,Light Drizzle,Wet,General Traffic / Speeding,Passenger Car
+Fillmore,California,2,2020-04-17 07:50:00,Fair,Dry,General Traffic / Speeding,Motorcycle
+Cleveland,Tennessee,2,2021-05-04 11:33:08,Light Rain with Thunder,Wet,General Traffic / Speeding,Van
+Sonora,California,2,2022-02-28 23:18:00.000000000,Fair,Dry,General Traffic / Speeding,Passenger Car
+Santa Ana,California,2,2021-11-02 07:13:56,Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Edison,New Jersey,4,2020-06-14 20:07:34,Fair,Dry,Pedestrian Crossing,Motorcycle
+Flowood,Mississippi,2,2020-10-21 13:52:00.000000000,Partly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Virginia Beach,Virginia,2,2022-07-06 18:13:30.000000000,Mostly Cloudy,Dry,General Traffic / Speeding,Bus
+Seattle,Washington,3,2016-11-03 18:00:19,Clear,Dry,General Traffic / Speeding,Passenger Car
+Harrisburg,Pennsylvania,2,2020-12-22 07:43:00,Cloudy,Dry,General Traffic / Speeding,Van
+Dayton,Ohio,3,2018-06-26 06:50:19,Clear,Dry,Junction / Intersection,Motorcycle
+Salt Lake City,Utah,2,2022-07-07 08:37:00,Fair,Dry,General Traffic / Speeding,Passenger Car
+Tampa,Florida,3,2021-02-10 09:44:21,Clear,Dry,General Traffic / Speeding,Passenger Car
+Bridgeport,New Jersey,2,2020-12-14 23:56:09,Fair,Dry,General Traffic / Speeding,Bus
+Arlington,Virginia,2,2022-11-18 23:25:10,Fair,Dry,Dead End / No Exit,Passenger Car
+Orlando,Florida,2,2022-02-02 10:34:00,Fair,Dry,Junction / Intersection,Passenger Car
+Bethesda,Maryland,2,2022-04-21 16:46:45,Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Boca Raton,Florida,2,2021-12-27 12:47:30,Fair,Dry,General Traffic / Speeding,Passenger Car
+Dallas,Texas,2,2017-12-04 10:16:15,Overcast,Dry,Pedestrian Crossing,Motorcycle
+Woodburn,Oregon,3,2019-07-13 11:04:16,Cloudy,Dry,General Traffic / Speeding,Motorcycle
+Los Angeles,California,2,2016-09-05 20:17:29,Clear,Dry,General Traffic / Speeding,Passenger Car
+Nashville,Tennessee,3,2021-10-31 13:43:18,Partly Cloudy,Dry,General Traffic / Speeding,Motorcycle
+Bradenton,Florida,2,2022-06-16 21:27:00,Fair,Dry,General Traffic / Speeding,Passenger Car
+Spokane,Washington,2,2019-07-29 06:00:20,Fair,Dry,Pedestrian Crossing,Passenger Car
+Brooklyn,New York,2,2022-09-11 13:16:31,Light Rain,Wet,Pedestrian Crossing,Truck
+Arlington,Virginia,3,2017-08-18 16:00:56,Mostly Cloudy,Dry,General Traffic / Speeding,Bus
+Houston,Texas,2,2018-05-03 06:58:26,Overcast,Dry,Junction / Intersection,Passenger Car
+Ontario,California,3,2017-08-07 17:45:00,Partly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Kent,Washington,3,2021-07-19 07:50:54,Fair,Dry,General Traffic / Speeding,Truck
+Medford,Minnesota,2,2022-08-12 07:55:39,Heavy T-Storm,Wet,General Traffic / Speeding,Motorcycle
+Winter Garden,Florida,2,2022-12-18 20:26:00,Fair,Dry,General Traffic / Speeding,Passenger Car
+Oklahoma City,Oklahoma,2,2017-09-07 08:03:57,Clear,Dry,General Traffic / Speeding,Passenger Car
+Saint Paul,Minnesota,2,2022-07-17 12:36:16,Fair,Dry,General Traffic / Speeding,Van
+Miami,Florida,2,2021-02-17 06:35:06,Mostly Cloudy,Dry,Pedestrian Crossing,Passenger Car
+Fort Lauderdale,Florida,2,2020-12-31 07:43:00,Fair,Dry,General Traffic / Speeding,Passenger Car
+Longs,South Carolina,2,2019-04-15 08:03:55,Fair,Dry,General Traffic / Speeding,Passenger Car
+Miami,Florida,2,2021-09-17 14:41:57,T-Storm,Wet,Junction / Intersection,Passenger Car
+Chester,New Jersey,2,2022-10-11 15:49:47.000000000,Fair,Dry,Pedestrian Crossing,Truck
+Hawthorne,California,3,2016-05-24 12:59:09,Clear,Dry,General Traffic / Speeding,Motorcycle
+Spartanburg,South Carolina,3,2018-02-21 08:05:48,Overcast,Dry,Junction / Intersection,Van
+Huron,California,2,2021-03-12 23:01:00,Fair,Dry,General Traffic / Speeding,Van
+Woodbridge,Virginia,2,2022-08-13 16:01:43,Fair,Dry,General Traffic / Speeding,Bus
+Lamar,South Carolina,2,2021-06-21 04:51:19,Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Winter Garden,Florida,2,2019-08-01 21:02:15,Fair,Wet,General Traffic / Speeding,Passenger Car
+Atlanta,Georgia,2,2023-01-14 20:55:00,Fair,Dry,Junction / Intersection,Bus
+Bethlehem,Pennsylvania,2,2018-12-13 09:23:08,Overcast,Dry,General Traffic / Speeding,Passenger Car
+Gurnee,Illinois,2,2019-09-10 20:25:15,Fair,Dry,General Traffic / Speeding,Van
+Cleveland,Ohio,2,2023-01-19 06:10:35,Rain,Wet,General Traffic / Speeding,Motorcycle
+Nashville,Tennessee,2,2018-04-03 05:47:07,Overcast,Dry,Pedestrian Crossing,Passenger Car
+Columbia,South Carolina,2,2017-10-13 15:04:39,Overcast,Dry,General Traffic / Speeding,Truck
+Scottsdale,Arizona,2,2019-08-30 07:08:16,Fair,Dry,General Traffic / Speeding,Passenger Car
+Kansas City,Kansas,2,2021-02-07 23:59:42,Cloudy,Icy,General Traffic / Speeding,Passenger Car
+Thousand Oaks,California,2,2021-09-09 23:48:19,Haze,Dry,General Traffic / Speeding,Truck
+Fort Worth,Texas,3,2017-11-06 18:54:11,Clear,Dry,General Traffic / Speeding,Passenger Car
+Palmdale,California,2,2018-03-20 17:14:34,Overcast,Dry,General Traffic / Speeding,Motorcycle
+Reno,Nevada,3,2020-06-26 13:00:28,Fair,Dry,General Traffic / Speeding,Motorcycle
+Rochester,New York,2,2020-04-17 19:36:15,Light Snow,Icy,General Traffic / Speeding,Motorcycle
+West Covina,California,3,2020-12-07 17:15:33,Fair,Dry,General Traffic / Speeding,Passenger Car
+San Lorenzo,California,2,2021-12-21 09:33:30,Fair,Dry,General Traffic / Speeding,Passenger Car
+Kissimmee,Florida,2,2022-01-19 16:22:00,Partly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+New Cuyama,California,2,2021-09-22 08:21:24,Fair,Dry,General Traffic / Speeding,Passenger Car
+Austin,Texas,2,2018-11-07 08:28:44,Mostly Cloudy,Dry,General Traffic / Speeding,Bus
+Lorton,Virginia,3,2017-06-28 10:55:59,Clear,Dry,Junction / Intersection,Passenger Car
+Richmond,Virginia,2,2022-02-02 05:11:45,Fair,Icy,General Traffic / Speeding,Passenger Car
+Orlando,Florida,2,2020-12-18 14:11:00,Fair,Dry,General Traffic / Speeding,Motorcycle
+Westminster,Colorado,2,2020-03-20 09:57:51,Cloudy,Icy,General Traffic / Speeding,Passenger Car
+Linden,New Jersey,2,2020-11-14 00:48:43,Fair,Dry,General Traffic / Speeding,Passenger Car
+Holiday,Florida,2,2017-05-24 12:01:35,Rain,Wet,General Traffic / Speeding,Passenger Car
+Fredericksburg,Virginia,2,2021-12-02 17:54:00,Fair,Dry,Failure to Yield,Van
+Bronx,New York,2,2022-05-23 15:50:41,Mostly Cloudy,Dry,General Traffic / Speeding,Motorcycle
+Indianapolis,Indiana,2,2017-07-05 12:55:48,Clear,Dry,General Traffic / Speeding,Passenger Car
+Sacramento,California,2,2020-12-11 15:56:00,Cloudy,Dry,Pedestrian Crossing,Bus
+Phoenix,Arizona,2,2023-01-20 13:34:30,Partly Cloudy,Dry,General Traffic / Speeding,Motorcycle
+Milwaukee,Wisconsin,2,2019-12-19 07:11:43,Fair,Icy,General Traffic / Speeding,Motorcycle
+Cocoa,Florida,2,2023-01-22 17:16:00,Partly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Charlottesville,Virginia,4,2023-02-22 09:39:00.000000000,Mostly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Escondido,California,2,2020-09-28 12:19:00,Fair,Dry,General Traffic / Speeding,Motorcycle
+Minneapolis,Minnesota,3,2018-11-02 16:14:22,Mostly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Nashville,Tennessee,2,2019-01-22 11:10:11,Scattered Clouds,Dry,Pedestrian Crossing,Van
+Greensboro,North Carolina,2,2022-12-13 05:47:30,Partly Cloudy,Icy,General Traffic / Speeding,Motorcycle
+Elizabethtown,Pennsylvania,2,2022-12-02 16:44:51,Mostly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Staten Island,New York,2,2019-12-04 04:37:24,Cloudy,Dry,General Traffic / Speeding,Motorcycle
+Los Angeles,California,2,2016-09-21 23:14:13,Clear,Dry,General Traffic / Speeding,Bus
+Houston,Texas,2,2021-02-07 08:21:16,Fair,Dry,General Traffic / Speeding,Van
+Malvern,Pennsylvania,3,2022-07-26 14:52:40,Fair,Dry,General Traffic / Speeding,Passenger Car
+Dallas,Texas,2,2019-08-19 04:10:02,Fair,Dry,General Traffic / Speeding,Motorcycle
+Atlanta,Georgia,2,2021-10-20 07:10:30.000000,Fair,Dry,General Traffic / Speeding,Truck
+El Monte,California,2,2020-12-27 07:03:30,Cloudy,Dry,General Traffic / Speeding,Van
+Auburn,Washington,3,2018-06-25 19:26:18,Mostly Cloudy,Dry,General Traffic / Speeding,Motorcycle
+Daly City,California,2,2021-12-11 16:22:30,Mostly Cloudy,Dry,General Traffic / Speeding,Van
+Los Angeles,California,2,2019-10-20 06:21:00,Fair,Dry,General Traffic / Speeding,Passenger Car
+Colorado Springs,Colorado,3,2018-04-19 08:08:51,Partly Cloudy,Dry,Failure to Yield,Passenger Car
+Los Angeles,California,2,2016-11-14 10:02:28,Clear,Dry,General Traffic / Speeding,Passenger Car
+Lancaster,Texas,2,2016-10-01 14:49:15,Clear,Dry,General Traffic / Speeding,Truck
+Lexington,South Carolina,2,2021-02-23 06:08:00,Fair,Dry,General Traffic / Speeding,Truck
+Pasadena,California,2,2021-07-09 17:35:34,Clear,Dry,General Traffic / Speeding,Truck
+San Bernardino,California,2,2019-07-01 05:27:23,Fair,Dry,Pedestrian Crossing,Passenger Car
+Los Angeles,California,3,2021-04-11 20:10:57,Fair,Dry,General Traffic / Speeding,Motorcycle
+Oak Park,Illinois,2,2019-06-03 08:51:12,Cloudy,Dry,Pedestrian Crossing,Bus
+Kansas City,Kansas,2,2022-03-07 06:44:36.000000000,Cloudy,Icy,Junction / Intersection,Passenger Car
+South El Monte,California,2,2019-05-15 17:43:40,Cloudy,Dry,General Traffic / Speeding,Van
+Crystal Lake,Illinois,2,2017-01-20 09:07:47,Overcast,Dry,General Traffic / Speeding,Van
+Norfolk,Virginia,3,2018-02-09 15:48:36,Scattered Clouds,Dry,General Traffic / Speeding,Truck
+Colorado Springs,Colorado,2,2022-11-23 18:22:37,Mostly Cloudy / Windy,Dry,Pedestrian Crossing,Passenger Car
+Hendersonville,North Carolina,2,2022-07-04 12:30:00,Partly Cloudy,Dry,General Traffic / Speeding,Motorcycle
+St Petersburg,Florida,2,2022-04-07 13:03:00,Light Rain with Thunder,Wet,General Traffic / Speeding,Bus
+Sturbridge,Massachusetts,2,2021-07-01 11:06:49,Fair,Dry,General Traffic / Speeding,Van
+Sun Lakes,Arizona,2,2022-01-18 13:28:07,Mostly Cloudy,Dry,Pedestrian Crossing,Bus
+Osseo,Minnesota,3,2017-10-09 16:10:12,Overcast,Dry,General Traffic / Speeding,Bus
+Wells,Nevada,3,2017-09-08 12:58:50,Mostly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+West Columbia,South Carolina,2,2021-01-27 04:22:03,Cloudy,Dry,General Traffic / Speeding,Van
+Bellwood,Illinois,3,2021-05-11 07:12:42,Fair,Dry,General Traffic / Speeding,Truck
+San Francisco,California,2,2022-04-09 02:27:30.000000000,Fair,Dry,Junction / Intersection,Bus
+Charlotte,North Carolina,2,2020-02-21 17:18:58,Fair,Dry,General Traffic / Speeding,Passenger Car
+Harleyville,South Carolina,2,2021-03-25 18:53:35,Fair,Dry,General Traffic / Speeding,Passenger Car
+Maitland,Florida,3,2017-11-26 22:25:51,Clear,Dry,General Traffic / Speeding,Motorcycle
+Boise,Idaho,2,2022-12-12 16:13:00.000000000,Cloudy,Dry,Pedestrian Crossing,Passenger Car
+Minneapolis,Minnesota,2,2020-10-26 22:11:52,Fair,Icy,General Traffic / Speeding,Motorcycle
+Flint,Michigan,2,2020-11-08 06:32:00,Clear,Dry,General Traffic / Speeding,Passenger Car
+Apex,North Carolina,2,2022-08-21 16:32:02.000000000,Mostly Cloudy,Dry,General Traffic / Speeding,Bus
+Saint Paul,Minnesota,3,2018-01-12 09:54:32,Clear,Icy,General Traffic / Speeding,Motorcycle
+Dayton,Ohio,2,2021-01-05 04:50:00,Cloudy,Icy,General Traffic / Speeding,Passenger Car
+Acampo,California,2,2016-05-17 10:12:08,Clear,Dry,General Traffic / Speeding,Motorcycle
+Greenville,South Carolina,2,2019-04-24 16:57:58,Fair,Dry,Pedestrian Crossing,Passenger Car
+Fort Pierce,Florida,2,2021-02-01 14:40:00,Fair / Windy,Dry,General Traffic / Speeding,Van
+Hagerstown,Maryland,2,2020-12-31 22:46:53,Fair,Icy,Junction / Intersection,Van
+Festus,Missouri,2,2022-09-01 06:44:30.000000000,Fair,Dry,Junction / Intersection,Motorcycle
+Kansas City,Missouri,3,2018-07-30 12:58:07,Scattered Clouds,Dry,General Traffic / Speeding,Passenger Car
+Richmond,Virginia,2,2020-10-23 07:25:06,Fog,Dry,General Traffic / Speeding,Passenger Car
+Dallas,Texas,2,2017-06-28 22:23:00,Partly Cloudy,Dry,Pedestrian Crossing,Van
+Corona,New York,3,2017-09-19 08:30:45,Mostly Cloudy,Dry,General Traffic / Speeding,Truck
+Delmont,New Jersey,2,2022-05-19 23:56:23,Fair,Dry,General Traffic / Speeding,Truck
+Ontario,California,3,2018-06-27 22:44:20,Clear,Dry,General Traffic / Speeding,Passenger Car
+Scottsdale,Arizona,4,2019-10-01 13:34:31,Fair,Dry,Pedestrian Crossing,Passenger Car
+Hallandale,Florida,2,2020-12-03 04:02:30,Mostly Cloudy,Dry,Junction / Intersection,Motorcycle
+Hancock,Maryland,2,2022-04-07 07:37:00.000000000,Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Waldwick,New Jersey,2,2022-06-08 17:48:22.000000000,Fair,Dry,Pedestrian Crossing,Passenger Car
+Claremont,California,2,2022-06-19 11:00:16,Fair,Dry,General Traffic / Speeding,Bus
+San Diego,California,2,2022-09-22 13:59:30,Fair,Dry,General Traffic / Speeding,Passenger Car
+Montgomery,Alabama,2,2022-03-19 16:55:24,Fair,Dry,General Traffic / Speeding,Van
+Taylors,South Carolina,2,2021-05-20 08:56:23,Fair,Dry,General Traffic / Speeding,Passenger Car
+Moreno Valley,California,2,2021-01-23 22:27:00,Clear,Dry,General Traffic / Speeding,Motorcycle
+Tampa,Florida,2,2022-07-16 18:05:00,Mostly Cloudy,Dry,Junction / Intersection,Van
+Newhall,California,2,2020-03-05 08:07:00,Fair,Dry,General Traffic / Speeding,Motorcycle
+Annapolis,Maryland,2,2022-05-05 00:18:30.000000000,Fair,Dry,General Traffic / Speeding,Passenger Car
+Kissimmee,Florida,3,2020-06-18 18:54:27,Light Rain with Thunder,Wet,General Traffic / Speeding,Truck
+Huntersville,North Carolina,2,2021-02-26 18:46:00,Rain,Wet,General Traffic / Speeding,Motorcycle
+Detroit,Michigan,2,2018-01-03 18:00:21,Light Snow,Icy,General Traffic / Speeding,Passenger Car
+Wolf Creek,Oregon,2,2020-03-30 12:45:28,Light Rain,Wet,General Traffic / Speeding,Passenger Car
+Orlando,Florida,2,2022-05-12 17:53:59.000000000,Mostly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Richmond,Virginia,2,2021-10-26 06:25:19,Cloudy,Dry,Pedestrian Crossing,Bus
+Union,South Carolina,2,2019-02-15 12:35:12,Overcast,Dry,General Traffic / Speeding,Van
+Somerset,Pennsylvania,2,2022-01-22 10:52:00,Fair,Icy,General Traffic / Speeding,Van
+Hamilton,Ohio,2,2021-10-21 17:19:38,Fair,Dry,Pedestrian Crossing,Van
+Towson,Maryland,2,2019-10-24 10:32:39,Clear,Dry,General Traffic / Speeding,Truck
+Chicago,Illinois,2,2019-04-18 07:53:20,Cloudy,Dry,General Traffic / Speeding,Truck
+Galena,Ohio,2,2019-03-20 07:17:52,Scattered Clouds,Icy,General Traffic / Speeding,Passenger Car
+San Diego,California,2,2020-03-09 11:43:00,Partly Cloudy,Dry,General Traffic / Speeding,Van
+San Clemente,California,3,2016-11-25 14:26:40,Clear,Dry,General Traffic / Speeding,Passenger Car
+Downingtown,Pennsylvania,2,2021-05-31 19:32:02,Fair,Dry,General Traffic / Speeding,Motorcycle
+Sarasota,Florida,2,2021-12-03 08:29:03,Fog,Dry,General Traffic / Speeding,Motorcycle
+Brea,California,2,2019-09-26 09:33:00,Light Rain,Wet,General Traffic / Speeding,Passenger Car
+Jackson,Mississippi,2,2022-10-07 10:20:29.000000000,Fair,Dry,General Traffic / Speeding,Truck
+San Diego,California,2,2022-01-04 14:38:30,Fair,Dry,General Traffic / Speeding,Passenger Car
+Placerville,California,2,2019-09-05 04:17:41,Clear,Dry,General Traffic / Speeding,Bus
+Tampa,Florida,3,2018-07-10 15:49:53,Clear,Dry,General Traffic / Speeding,Motorcycle
+Orlando,Florida,2,2022-05-26 14:37:09.000000000,Partly Cloudy,Dry,General Traffic / Speeding,Bus
+Hudsonville,Michigan,4,2020-03-23 10:09:37,Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Little River,South Carolina,2,2021-02-08 15:21:40,Fair,Dry,General Traffic / Speeding,Passenger Car
+Charlotte,North Carolina,2,2019-08-23 21:14:27,Fair,Wet,Pedestrian Crossing,Passenger Car
+Kissimmee,Florida,2,2017-09-27 15:46:42,Mostly Cloudy,Dry,Pedestrian Crossing,Passenger Car
+Manhasset,New York,2,2017-02-23 17:06:11,Scattered Clouds,Dry,General Traffic / Speeding,Passenger Car
+Providence,Rhode Island,2,2022-07-14 22:41:00,Partly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Miami,Florida,2,2020-09-10 18:35:37,Fair,Dry,Pedestrian Crossing,Bus
+Baton Rouge,Louisiana,2,2020-11-27 02:09:00,Fog,Dry,Pedestrian Crossing,Passenger Car
+Palmyra,New Jersey,2,2021-09-20 08:25:34,Fair,Dry,Pedestrian Crossing,Passenger Car
+Merrick,New York,2,2023-01-17 07:08:30,Fair,Icy,General Traffic / Speeding,Motorcycle
+San Diego,California,3,2016-11-07 19:36:16,Clear,Dry,General Traffic / Speeding,Truck
+Sausalito,California,2,2022-12-10 18:30:00,Mostly Cloudy,Dry,General Traffic / Speeding,Motorcycle
+Dallas,Texas,2,2021-04-23 12:29:09,Cloudy,Dry,Pedestrian Crossing,Van
+Temple Hills,Maryland,2,2022-10-11 06:43:00,Fair,Dry,General Traffic / Speeding,Motorcycle
+Flint,Michigan,2,2019-01-23 20:38:49,Overcast,Icy,General Traffic / Speeding,Van
+Merced,California,2,2023-02-27 14:06:00.000000000,Rain,Wet,Junction / Intersection,Truck
+Darlington,South Carolina,2,2021-06-28 07:51:04,Fair,Dry,General Traffic / Speeding,Van
+Arlington,Virginia,2,2020-10-06 01:37:34,Fair,Dry,Junction / Intersection,Passenger Car
+Erie,Michigan,2,2017-06-21 10:59:51,Clear,Dry,General Traffic / Speeding,Passenger Car
+Buckeye,Arizona,2,2017-07-07 18:40:45,Clear,Dry,General Traffic / Speeding,Truck
+Norristown,Pennsylvania,2,2021-02-01 01:41:00,Light Snow,Icy,General Traffic / Speeding,Passenger Car
+Hilliard,Ohio,3,2019-01-15 08:03:27,Overcast,Icy,General Traffic / Speeding,Motorcycle
+Chandler,Arizona,2,2021-10-09 18:31:00,Partly Cloudy,Dry,Pedestrian Crossing,Passenger Car
+Sacramento,California,2,2020-03-07 13:23:00,Cloudy,Wet,Pedestrian Crossing,Passenger Car
+Charlotte,North Carolina,2,2021-12-29 14:40:08,Cloudy,Wet,General Traffic / Speeding,Passenger Car
+Hamilton,Virginia,2,2018-10-25 09:48:47,Clear,Dry,General Traffic / Speeding,Motorcycle
+Los Angeles,California,2,2021-01-21 22:39:59,Fair,Dry,General Traffic / Speeding,Passenger Car
+Raleigh,North Carolina,2,2022-12-21 16:31:53,Cloudy,Dry,Pedestrian Crossing,Van
+Clements,California,2,2022-11-16 14:15:00,Clear,Dry,General Traffic / Speeding,Motorcycle
+Backus,Minnesota,2,2023-03-28 12:12:30.000000000,Snow,Icy,General Traffic / Speeding,Passenger Car
+San Diego,California,2,2023-03-24 21:43:30.000000000,Fair,Dry,General Traffic / Speeding,Motorcycle
+Baton Rouge,Louisiana,3,2022-03-05 18:19:58,Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Houston,Texas,2,2018-03-02 11:18:52,Clear,Dry,General Traffic / Speeding,Passenger Car
+Globe,Arizona,4,2022-09-08 14:18:00.000000000,Fair,Dry,General Traffic / Speeding,Van
+Minneapolis,Minnesota,2,2023-02-01 06:59:02.000000000,Fair,Icy,General Traffic / Speeding,Motorcycle
+Chicago,Illinois,3,2021-02-19 11:06:11,Fair,Icy,General Traffic / Speeding,Passenger Car
+Azusa,California,3,2018-10-30 07:14:15,Overcast,Dry,General Traffic / Speeding,Truck
+Saint Louis,Missouri,4,2018-12-13 19:30:48,Light Rain,Wet,General Traffic / Speeding,Passenger Car
+Sunbury,Pennsylvania,2,2021-10-09 11:07:00,Cloudy,Dry,General Traffic / Speeding,Truck
+Greenville,South Carolina,2,2017-11-16 14:07:40,Clear,Dry,General Traffic / Speeding,Van
+Austin,Texas,2,2022-12-12 10:32:32.000000000,Fog,Dry,General Traffic / Speeding,Van
+Detroit,Michigan,2,2023-01-21 20:34:00,Cloudy,Dry,Junction / Intersection,Van
+Baton Rouge,Louisiana,2,2019-11-14 20:03:50,Cloudy,Dry,General Traffic / Speeding,Passenger Car
+The Dalles,Oregon,2,2021-02-15 19:13:31,Cloudy,Icy,Junction / Intersection,Van
+Mount Airy,Maryland,2,2023-01-14 15:13:00,Cloudy,Dry,General Traffic / Speeding,Van
+Washington,District of Columbia,2,2022-04-19 08:58:54,Fair,Dry,Pedestrian Crossing,Van
+Houston,Texas,2,2019-09-12 16:36:55,Fair,Dry,General Traffic / Speeding,Passenger Car
+Reading,Pennsylvania,2,2020-10-29 16:32:00,Light Rain,Wet,General Traffic / Speeding,Passenger Car
+Miami,Florida,2,2021-02-02 19:29:36,Fair,Dry,General Traffic / Speeding,Passenger Car
+Doral,Florida,4,2019-09-07 00:42:06,Partly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Glendora,California,3,2019-03-21 05:57:50,Overcast,Dry,General Traffic / Speeding,Passenger Car
+Rochester,New York,2,2022-08-18 10:45:00.000000000,Mostly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Minneapolis,Minnesota,2,2021-11-26 17:55:44,Mostly Cloudy,Dry,General Traffic / Speeding,Van
+Exeter,California,2,2020-02-12 10:26:47,Fair,Dry,Pedestrian Crossing,Passenger Car
+Melbourne,Florida,2,2022-05-11 17:53:39.000000000,Fair,Dry,Pedestrian Crossing,Motorcycle
+San Jose,California,3,2016-10-17 02:11:58,Clear,Dry,General Traffic / Speeding,Truck
+Capitol Heights,Maryland,2,2022-07-07 07:39:00,Cloudy,Dry,General Traffic / Speeding,Motorcycle
+Laurel,Maryland,2,2020-06-22 13:30:46,Partly Cloudy,Dry,Pedestrian Crossing,Truck
+San Pablo,California,2,2020-11-20 16:04:00,Fair,Dry,General Traffic / Speeding,Truck
+Raleigh,North Carolina,2,2021-11-22 18:10:00,Mostly Cloudy,Dry,General Traffic / Speeding,Van
+Miami,Florida,2,2020-11-21 22:40:52,Fair,Dry,Junction / Intersection,Bus
+Hialeah,Florida,2,2021-09-12 14:10:52.000000000,Partly Cloudy,Dry,General Traffic / Speeding,Truck
+Corona,New York,2,2016-10-21 18:46:50,Scattered Clouds,Dry,General Traffic / Speeding,Truck
+Johnston,Rhode Island,2,2022-02-25 10:18:00,Light Snow,Icy,General Traffic / Speeding,Van
+Castro Valley,California,2,2018-01-23 13:00:59,Partly Cloudy,Dry,General Traffic / Speeding,Van
+North Salem,New York,2,2019-10-04 07:40:59,Partly Cloudy,Dry,Junction / Intersection,Passenger Car
+Stockton,California,2,2021-06-27 10:04:20,Fair,Dry,Junction / Intersection,Truck
+Sacramento,California,2,2022-05-13 17:58:30,Fair,Dry,General Traffic / Speeding,Truck
+Livermore,California,2,2018-09-11 23:52:08,Clear,Dry,General Traffic / Speeding,Bus
+Myrtle Beach,South Carolina,2,2022-03-18 14:11:35,Fair,Dry,Junction / Intersection,Truck
+Lenexa,Kansas,2,2021-02-15 11:45:41,Light Snow,Icy,General Traffic / Speeding,Truck
+Raleigh,North Carolina,2,2022-09-24 23:45:49.000000000,Partly Cloudy,Dry,General Traffic / Speeding,Bus
+Ladson,South Carolina,2,2021-05-20 08:33:53,Partly Cloudy,Dry,Pedestrian Crossing,Truck
+Daphne,Alabama,2,2020-10-30 13:50:00,Partly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Gold Beach,Oregon,2,2020-12-10 20:19:35,Mostly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Charlotte,North Carolina,2,2020-06-19 10:31:17,Mostly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Woodland,Washington,2,2022-08-13 20:39:00,Fair,Dry,General Traffic / Speeding,Passenger Car
+Colfax,California,2,2019-04-22 12:46:16,Fair,Dry,General Traffic / Speeding,Passenger Car
+Sacramento,California,2,2016-10-31 07:32:45,Partly Cloudy,Dry,General Traffic / Speeding,Motorcycle
+Corning,California,2,2020-12-18 02:19:00,Fair,Dry,General Traffic / Speeding,Van
+Newark,New Jersey,2,2022-09-06 14:22:05,Rain,Wet,General Traffic / Speeding,Passenger Car
+Van Nuys,California,3,2016-07-07 11:54:37,Clear,Dry,Junction / Intersection,Truck
+Linfield,Pennsylvania,2,2020-12-17 08:14:36,Cloudy,Icy,General Traffic / Speeding,Passenger Car
+Foxboro,Massachusetts,3,2016-07-27 04:07:36,Clear,Dry,General Traffic / Speeding,Bus
+Saint Petersburg,Florida,2,2018-04-04 08:46:35,Partly Cloudy,Dry,Pedestrian Crossing,Passenger Car
+Scott,Louisiana,2,2021-05-13 07:55:14,Cloudy,Dry,General Traffic / Speeding,Van
+Detroit,Michigan,3,2019-01-14 00:34:50,Clear,Icy,General Traffic / Speeding,Passenger Car
+Walnut Creek,California,2,2020-06-19 15:07:00,Fair,Dry,General Traffic / Speeding,Van
+Old Town,Florida,2,2021-10-08 22:35:00,Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Nashville,Tennessee,2,2022-12-03 05:34:00,Cloudy,Wet,General Traffic / Speeding,Motorcycle
+Milton,Florida,4,2017-02-23 15:03:52,Fair,Dry,General Traffic / Speeding,Passenger Car
+Clearlake Oaks,California,2,2021-10-15 09:19:00,Fair,Dry,General Traffic / Speeding,Motorcycle
+Salt Lake City,Utah,2,2023-02-06 07:18:30.000000000,Light Snow,Icy,General Traffic / Speeding,Truck
+Orlando,Florida,2,2021-02-01 22:55:00,Cloudy,Dry,Pedestrian Crossing,Motorcycle
+Hopkins,Minnesota,2,2016-07-23 17:56:27,Overcast,Dry,Pedestrian Crossing,Motorcycle
+Sicklerville,New Jersey,2,2018-07-19 05:50:57,Clear,Dry,General Traffic / Speeding,Bus
+Santa Clara,California,2,2021-12-07 18:53:04,Partly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Jacksonville,Florida,4,2017-11-17 22:28:38,Partly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Miami,Florida,2,2019-11-04 13:21:18,Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Attleboro,Massachusetts,3,2019-10-04 17:55:11,Fair,Dry,General Traffic / Speeding,Passenger Car
+Carlsbad,California,2,2022-02-25 10:05:00,Fair,Dry,General Traffic / Speeding,Truck
+Lexington,Kentucky,2,2018-03-22 17:33:25,Clear,Dry,Pedestrian Crossing,Bus
+Belton,South Carolina,2,2021-10-12 08:33:38,Fair,Dry,General Traffic / Speeding,Bus
+Glendale,California,3,2016-10-24 14:03:35,Overcast,Dry,General Traffic / Speeding,Truck
+Flint,Michigan,3,2017-11-22 11:24:16,Overcast,Icy,General Traffic / Speeding,Van
+Houston,Texas,3,2020-07-11 17:26:52,Partly Cloudy,Dry,General Traffic / Speeding,Motorcycle
+Lancaster,Pennsylvania,2,2023-01-05 15:20:30.000000000,Partly Cloudy,Dry,General Traffic / Speeding,Bus
+Miami,Florida,2,2021-10-07 16:11:53,Fair,Dry,Pedestrian Crossing,Passenger Car
+Los Angeles,California,3,2020-05-16 23:15:09,Fair,Dry,General Traffic / Speeding,Truck
+Harrisburg,Pennsylvania,2,2021-04-27 15:03:00.000000000,Fair,Dry,General Traffic / Speeding,Motorcycle
+Carrollton,Virginia,2,2021-03-23 13:34:00,Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Wichita Falls,Texas,2,2022-01-31 15:37:00.000000000,Fair,Dry,General Traffic / Speeding,Passenger Car
+Cincinnati,Ohio,4,2022-08-16 16:43:23,Mostly Cloudy,Dry,General Traffic / Speeding,Bus
+Houston,Texas,3,2017-05-03 11:10:28,Mostly Cloudy,Dry,Junction / Intersection,Bus
+Piedmont,South Carolina,2,2021-11-06 11:18:51,Fair,Dry,General Traffic / Speeding,Motorcycle
+Littlerock,California,2,2020-05-27 04:42:46,Fair,Dry,General Traffic / Speeding,Motorcycle
+Greenwich,Connecticut,2,2022-02-07 08:29:00,Light Snow,Icy,General Traffic / Speeding,Passenger Car
+Petaluma,California,2,2018-03-11 07:40:28,Fog,Dry,General Traffic / Speeding,Passenger Car
+Jacksonville,Florida,2,2022-11-10 11:32:00,Light Rain / Windy,Wet,General Traffic / Speeding,Truck
+Woodbridge,Virginia,3,2016-11-21 08:45:11,Clear,Dry,General Traffic / Speeding,Truck
+Apex,North Carolina,2,2017-10-07 07:31:01,Scattered Clouds,Dry,General Traffic / Speeding,Truck
+Dallas,Texas,2,2016-12-13 09:37:03,Fog,Dry,General Traffic / Speeding,Van
+Lodi,New Jersey,2,2022-05-26 21:43:15,Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Bellevue,Nebraska,2,2019-02-27 07:33:37,Light Snow,Icy,General Traffic / Speeding,Van
+Brandywine,Maryland,2,2021-10-06 07:48:00.000000000,Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Lehigh Acres,Florida,2,2017-08-09 16:39:45,Light Rain,Wet,Pedestrian Crossing,Passenger Car
+Fort Myers,Florida,2,2022-12-21 18:09:29,Cloudy,Dry,Pedestrian Crossing,Passenger Car
+Kansas City,Missouri,3,2019-02-05 15:52:50,Overcast,Icy,General Traffic / Speeding,Passenger Car
+York,Pennsylvania,2,2021-02-14 04:16:00,Cloudy,Icy,General Traffic / Speeding,Motorcycle
+Kearny,New Jersey,2,2016-08-05 13:05:07,Mostly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Mamaroneck,New York,2,2018-05-17 17:43:26,Partly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Gardena,California,2,2021-11-02 13:47:05,Fair,Dry,General Traffic / Speeding,Motorcycle
+Rock Hill,South Carolina,2,2018-04-12 10:36:42,Clear,Dry,General Traffic / Speeding,Truck
+Springfield,Missouri,2,2022-10-16 15:24:00,Fair,Dry,General Traffic / Speeding,Passenger Car
+Mesquite,Texas,2,2018-02-20 06:08:00,Overcast,Wet,General Traffic / Speeding,Passenger Car
+Mequon,Wisconsin,3,2022-08-03 20:47:40,Fair,Dry,General Traffic / Speeding,Passenger Car
+Pompano Beach,Florida,2,2023-01-20 17:28:00,Fair,Dry,Junction / Intersection,Van
+Houston,Texas,2,2021-09-08 05:31:01,Partly Cloudy,Dry,Pedestrian Crossing,Passenger Car
+Guerneville,California,2,2021-07-06 13:13:00,Fair,Dry,General Traffic / Speeding,Passenger Car
+Charlotte,North Carolina,2,2019-05-15 07:31:10,Mostly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Diamond Bar,California,2,2021-02-02 22:18:00.000000000,Fair,Dry,General Traffic / Speeding,Truck
+Metairie,Louisiana,3,2022-08-25 07:05:18,Mostly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Pittsburgh,Pennsylvania,3,2020-01-28 17:44:19,Cloudy,Dry,General Traffic / Speeding,Motorcycle
+Seattle,Washington,2,2016-10-05 04:47:52,Mostly Cloudy,Dry,Pedestrian Crossing,Passenger Car
+Falls Village,Connecticut,2,2018-01-09 08:15:41,Overcast,Icy,Pedestrian Crossing,Van
+Spring Hill,Florida,2,2020-06-23 06:56:07,Fair,Dry,Pedestrian Crossing,Passenger Car
+North Miami,Florida,2,2021-12-31 13:45:00,Fair,Dry,Pedestrian Crossing,Passenger Car
+Shafter,California,2,2022-08-24 06:35:00,Haze,Dry,General Traffic / Speeding,Passenger Car
+Spartanburg,South Carolina,2,2019-03-15 18:50:34,Clear,Dry,General Traffic / Speeding,Motorcycle
+Pelham,Alabama,2,2021-03-17 17:23:21,Mostly Cloudy,Dry,Junction / Intersection,Motorcycle
+Imbler,Oregon,2,2020-02-21 22:56:47,Fair,Dry,General Traffic / Speeding,Passenger Car
+Santa Rosa,California,2,2016-12-20 19:28:42,Clear,Dry,General Traffic / Speeding,Passenger Car
+Raleigh,North Carolina,2,2019-09-26 11:17:48,Fair,Dry,Pedestrian Crossing,Motorcycle
+Houston,Texas,2,2021-01-09 00:55:00,Fair,Dry,General Traffic / Speeding,Truck
+Nashville,Tennessee,2,2019-08-23 08:53:12,Mostly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Downingtown,Pennsylvania,2,2021-02-07 15:34:16,Mostly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+The Dalles,Oregon,2,2022-09-24 16:23:46,Fair,Dry,General Traffic / Speeding,Van
+Saint Charles,Missouri,2,2020-10-28 07:15:38,Cloudy,Dry,General Traffic / Speeding,Van
+Hollywood,Florida,4,2021-04-18 00:32:05,Fair,Dry,General Traffic / Speeding,Truck
+Santa Maria,California,2,2021-10-19 09:32:00,Fair,Dry,General Traffic / Speeding,Bus
+Gainesville,Florida,2,2021-09-10 08:21:00,Partly Cloudy,Dry,General Traffic / Speeding,Truck
+Baton Rouge,Louisiana,2,2020-01-01 00:23:14,Fair,Dry,General Traffic / Speeding,Passenger Car
+Pasadena,Maryland,2,2020-04-07 16:41:56,Mostly Cloudy,Wet,General Traffic / Speeding,Truck
+Altamonte Springs,Florida,3,2018-09-03 04:05:11,Scattered Clouds,Dry,Pedestrian Crossing,Passenger Car
+Baltimore,Maryland,2,2022-11-18 11:32:39,Clear,Dry,General Traffic / Speeding,Passenger Car
+Echo Lake,California,2,2020-10-16 17:21:00,Fair,Dry,General Traffic / Speeding,Passenger Car
+Riverside,California,2,2021-05-03 10:32:46,Fair,Dry,General Traffic / Speeding,Passenger Car
+Greenville,South Carolina,2,2021-05-06 05:39:30,Fair,Dry,General Traffic / Speeding,Van
+Detroit,Michigan,3,2021-10-13 05:57:30,Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Oak Brook,Illinois,2,2018-01-03 18:20:09,Overcast,Icy,Pedestrian Crossing,Passenger Car
+Estero,Florida,2,2021-01-25 13:47:30,Fair,Dry,General Traffic / Speeding,Van
+Gilchrist,Oregon,2,2018-04-17 07:18:54,Clear,Dry,General Traffic / Speeding,Van
+Thomasville,Georgia,4,2022-06-27 11:43:00,Fair,Dry,General Traffic / Speeding,Motorcycle
+Sacramento,California,2,2022-01-14 11:56:00,Fair,Dry,General Traffic / Speeding,Motorcycle
+Fort Washington,Maryland,2,2022-07-11 15:30:04,Fair,Dry,General Traffic / Speeding,Van
+Lansdale,Pennsylvania,2,2020-06-04 14:12:27,Partly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Los Angeles,California,4,2017-12-30 23:05:49,Overcast,Dry,Junction / Intersection,Truck
+San Rafael,California,2,2021-12-15 19:25:30,Cloudy,Dry,Speed Bump,Van
+Fort Lauderdale,Florida,2,2022-06-29 14:42:52,Fair,Dry,General Traffic / Speeding,Passenger Car
+Long Beach,California,2,2021-01-16 02:39:00,Fair,Dry,General Traffic / Speeding,Passenger Car
+Salt Lake City,Utah,2,2021-06-08 14:24:00,Fair / Windy,Dry,General Traffic / Speeding,Passenger Car
+Baton Rouge,Louisiana,2,2020-11-29 18:33:00,Cloudy,Dry,Junction / Intersection,Truck
+Dallas,Texas,3,2019-06-20 15:13:12,Fair,Dry,General Traffic / Speeding,Passenger Car
+Bradenton,Florida,2,2020-02-10 08:19:59,Fair,Dry,General Traffic / Speeding,Passenger Car
+Wichita,Kansas,2,2022-12-21 13:27:00.000000000,Wintry Mix,Icy,General Traffic / Speeding,Motorcycle
+Miami,Florida,2,2022-07-14 06:29:30,Fair,Dry,General Traffic / Speeding,Bus
+Dallas,Texas,3,2022-06-18 16:47:13,Partly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Okeechobee,Florida,3,2017-09-10 12:02:30,Light Rain,Wet,General Traffic / Speeding,Bus
+Los Angeles,California,2,2023-02-22 19:33:00.000000000,Fair,Dry,General Traffic / Speeding,Passenger Car
+Allentown,Pennsylvania,3,2022-01-18 09:52:57,Fair,Dry,General Traffic / Speeding,Bus
+Bell Gardens,California,2,2017-01-06 18:34:12,Clear,Dry,General Traffic / Speeding,Bus
+Des Plaines,Illinois,3,2018-03-23 16:09:58,Clear,Dry,General Traffic / Speeding,Passenger Car
+Irvington,New York,2,2021-07-23 18:15:01,Partly Cloudy,Dry,General Traffic / Speeding,Motorcycle
+Melrose,Minnesota,2,2023-01-04 08:24:02.000000000,Light Snow,Icy,General Traffic / Speeding,Bus
+Portland,Oregon,2,2017-01-27 15:22:36,Clear,Dry,General Traffic / Speeding,Motorcycle
+Oklahoma City,Oklahoma,2,2018-07-26 21:37:55,Overcast,Dry,General Traffic / Speeding,Bus
+North Miami,Florida,2,2022-01-24 11:47:00,Fair,Dry,Pedestrian Crossing,Truck
+Van Nuys,California,3,2020-10-24 05:40:09,Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Southampton,Pennsylvania,2,2021-11-19 08:10:05,Fair,Dry,General Traffic / Speeding,Motorcycle
+Orlando,Florida,2,2022-02-24 17:08:56.000000000,Mostly Cloudy,Dry,General Traffic / Speeding,Van
+York,South Carolina,2,2020-02-12 06:58:10,Cloudy,Dry,General Traffic / Speeding,Van
+Nashville,Tennessee,2,2020-10-05 16:17:48,Fair,Dry,General Traffic / Speeding,Passenger Car
+Orlando,Florida,2,2022-03-24 09:16:00,Mostly Cloudy,Dry,General Traffic / Speeding,Truck
+Santa Clara,California,2,2019-09-05 15:52:59,Partly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Glendale,California,2,2017-07-27 13:22:01,Clear,Dry,General Traffic / Speeding,Van
+San Diego,California,3,2017-07-19 17:34:46,Mostly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Burlingame,California,2,2020-11-20 20:12:00,Fair,Dry,Pedestrian Crossing,Van
+Mesquite,Texas,3,2018-12-02 13:51:54,Clear,Dry,General Traffic / Speeding,Motorcycle
+Walton,Oregon,2,2021-12-13 08:27:00,Rain,Wet,General Traffic / Speeding,Truck
+Carlstadt,New Jersey,2,2022-09-29 15:28:09.000000000,Fair,Dry,General Traffic / Speeding,Truck
+Lawndale,California,2,2021-09-27 13:33:30,Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Yonkers,New York,2,2017-12-19 19:19:52,Clear,Dry,Junction / Intersection,Bus
+Murfreesboro,Tennessee,3,2021-02-12 06:08:24,Cloudy,Icy,General Traffic / Speeding,Van
+Nashville,Tennessee,2,2020-08-13 08:51:31,Partly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Columbus,Ohio,2,2019-12-20 11:52:08,Fair,Dry,General Traffic / Speeding,Passenger Car
+Flushing,New York,2,2020-06-30 15:00:41,Mostly Cloudy,Dry,Junction / Intersection,Passenger Car
+Portland,Oregon,2,2020-09-21 01:39:10,Smoke,Dry,General Traffic / Speeding,Truck
+Houston,Texas,2,2020-11-27 21:51:38,Rain,Wet,General Traffic / Speeding,Bus
+Chinook,Montana,2,2021-12-26 13:29:27,Cloudy,Icy,General Traffic / Speeding,Van
+Colonial Heights,Virginia,2,2021-08-07 13:23:06,Heavy Rain,Wet,General Traffic / Speeding,Passenger Car
+Orlando,Florida,4,2019-03-15 11:15:06,Clear,Dry,Pedestrian Crossing,Motorcycle
+Miami,Florida,2,2021-06-02 13:03:00.000000000,Rain,Wet,General Traffic / Speeding,Passenger Car
+Corona,California,2,2016-08-12 12:12:57,Clear,Dry,General Traffic / Speeding,Motorcycle
+Miami,Florida,2,2020-12-24 00:17:27.000000000,Partly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Philadelphia,Pennsylvania,2,2022-08-28 03:03:00,Fair,Dry,Pedestrian Crossing,Van
+Tulsa,Oklahoma,2,2018-07-27 07:02:12,Mostly Cloudy,Dry,Pedestrian Crossing,Bus
+Anaheim,California,2,2019-09-21 04:20:00,Fair,Dry,General Traffic / Speeding,Passenger Car
+Alamo,California,2,2019-06-05 11:43:39,Fair,Dry,Pedestrian Crossing,Van
+Moore,South Carolina,2,2019-11-20 07:27:51,Fair,Dry,General Traffic / Speeding,Bus
+Pensacola,Florida,3,2022-04-28 15:09:14,Fair,Dry,General Traffic / Speeding,Passenger Car
+Dallas,Texas,3,2021-06-10 16:00:03,Fair,Dry,General Traffic / Speeding,Passenger Car
+Los Angeles,California,2,2016-05-24 20:07:19,Mostly Cloudy,Dry,Pedestrian Crossing,Van
+Dimondale,Michigan,3,2019-02-28 17:12:13,Partly Cloudy,Icy,General Traffic / Speeding,Passenger Car
+Sterling,Virginia,2,2017-04-07 08:49:06,Mostly Cloudy,Dry,General Traffic / Speeding,Passenger Car
+Clio,Michigan,2,2018-03-23 16:24:15,Clear,Dry,General Traffic / Speeding,Truck
+Portland,Oregon,2,2018-05-19 08:03:45,Overcast,Dry,General Traffic / Speeding,Motorcycle
+Pflugerville,Texas,2,2017-07-17 11:34:20,Clear,Dry,General Traffic / Speeding,Passenger Car
+Monterey Park,California,3,2019-01-12 04:32:23,Light Rain,Wet,General Traffic / Speeding,Passenger Car
+Seagoville,Texas,2,2021-12-28 12:12:39.000000000,Fair,Dry,General Traffic / Speeding,Motorcycle
+Atlanta,Georgia,3,2018-10-08 15:01:59,Mostly Cloudy,Dry,General Traffic / Speeding,Truck

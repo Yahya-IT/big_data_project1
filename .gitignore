@@ -1,5 +1,13 @@
 venv/
-__pycache__/
+checkpoints/
 spark-checkpoints/
+__pycache__/
 *.pyc
-.env
+traffic_accidents_5000.csv
+US_Accidents_March23.csv
+run_me.py
+producer.py
+reset_pipeline.sh
+requirements.txt
+data/prepare_kaggle_batches.py
+data/prepare_kaggle_batches.py
